@@ -57,19 +57,19 @@ div.addEventListener('click', (event) => {
   console.log(event);
 });
 
-// button.addEventListener('click', (event) => {
-//   event.stopPropagation();
-//   // event.stopImmediatePropagation();
-//   console.log('CLICKED: BUTTON');
-//   console.log(event);
-// });
-
-button.addEventListener('mouseenter', (event) => {
+button.addEventListener('click', (event) => {
   event.stopPropagation();
   // event.stopImmediatePropagation();
   console.log('CLICKED: BUTTON');
   console.log(event);
 });
+
+// button.addEventListener('mouseenter', (event) => {
+//   event.stopPropagation();
+//   // event.stopImmediatePropagation();
+//   console.log('CLICKED: BUTTON');
+//   console.log(event);
+// });
 
 const listItems = document.querySelectorAll('li');
 
@@ -85,4 +85,7 @@ list.addEventListener('click', (event) => {
   // console.log(event.currentTarget);
   // event.target.classList.toggle('highlight');
   event.target.closest('li').classList.toggle('highlight');
+
+  // form.submit();
+  button.click();
 });
