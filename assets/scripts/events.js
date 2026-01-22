@@ -70,3 +70,17 @@ button.addEventListener('mouseenter', (event) => {
   console.log('CLICKED: BUTTON');
   console.log(event);
 });
+
+const listItems = document.querySelectorAll('li');
+
+const list = document.querySelector('ul');
+
+// listItems.forEach((listItem) => {
+//   listItem.addEventListener('click', (event) => {
+//     event.target.classList.toggle('highlight');
+//   });
+// });
+
+list.addEventListener('click', (event) => {
+  event.target.classList.toggle('highlight');
+});
